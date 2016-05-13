@@ -1,10 +1,19 @@
-Welcome to the DansingLinks wiki!
+Guidelines
 
 Vous devez soumettre votre projet sous la forme d'une archive au for-
 mat .zip ou .tar.gz telle  que,  une  fois  l'archive  decompressee,  on  obtient  un fichier rapport.pdf et un sous-repertoire src contenant tous les  fichiers source Java ou OCaml. (Donc, ne creez pas de sous-repertoires danssrc.) Nommez les fichiers principal Main.java.
 Privilegiez la correction vis-a-vis de la performance.
 L'ecacite ne peut ^etre que secondaire vis-a-vis de la correction : en e et, l'ecacite d'un programme incorrect
-n'a  aucun  sens.  En  particulier,  vous  pouvez  inserer  des  assertions assert (...) dans votre code, qui seront veri ees pendant l'execution.
+n'a  aucun  sens.  En  particulier,  vous  pouvez  inserer  des  assertions assert (...) dans votre code, qui seront verifiees pendant l'execution.
+
+Votre projet sera compilé comme suit:
+cd src
+javac *.java
+Il sera éxécute comme suit
+cd src
+java -ea Main <argument>
+(<argument> - emc ou pavage)
+
 
 N'optimisez pas prematurement
 
