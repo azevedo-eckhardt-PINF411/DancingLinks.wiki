@@ -6,7 +6,7 @@ Privilegiez la correction vis-a-vis de la performance.
 L'ecacite ne peut ^etre que secondaire vis-a-vis de la correction : en e et, l'ecacite d'un programme incorrect
 n'a  aucun  sens.  En  particulier,  vous  pouvez  inserer  des  assertions assert (...) dans votre code, qui seront verifiees pendant l'execution.
 
-Votre projet sera compilé comme suit:
+Votre projet sera compilé comme suit:\n
 cd src
 javac *.java
 Il sera éxécute comme suit
