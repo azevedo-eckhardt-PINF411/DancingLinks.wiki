@@ -19,6 +19,8 @@ cd src
 java -ea Main <argument> (<argument> - emc ou pavage)
 
 
+
+
 N'optimisez pas prematurement
 
 Ne cedez donc pas a la tentation de l'optimisation prematuree. Accordez la priorite a la clarte de votre code. Faites tout pour qu'il soit facile a modi er, de facon a pouvoir experimenter rapidement de nouvelles idees.
